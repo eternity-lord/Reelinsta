@@ -1,0 +1,3 @@
+قالب شروع، نه ویدیوی نهایی. در ویندوز Python 3.11 و FFmpeg با libx264 در PATH لازم است. ابتدا setup.bat (نیازمند اینترنت)، سپس render.bat. پیش‌نمایش: `.venv\Scripts\python preview.py`. خروجی در output. در سایر سیستم‌ها Playwright را از requirements.txt نصب و `python -m playwright install chromium` سپس `python render.py` اجرا کن.
+
+مدت به ثانیه است. ابعاد نهایی و پیش‌نمایش باید زوج باشند. audio مسیر نسبی میکس نهایی است؛ null یعنی بی‌صدا. صحنه‌ها را در data/scenes.json به ثانیه تعریف کن. فایل‌های جدید صحنه باید در index.html بارگذاری شوند. شیدرها نمونهٔ اختیاری WebGL هستند و خودکار فعال نیستند. برای هر پروژه این راهنما را با مشخصات واقعی به‌روز کن.
